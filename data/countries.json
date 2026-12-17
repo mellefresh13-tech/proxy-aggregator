@@ -2,32 +2,8 @@
   {
     "code": "US",
     "name": "United States",
-    "count": 4,
-    "best": "0557208e7dac15e2"
-  },
-  {
-    "code": "GB",
-    "name": "United Kingdom",
-    "count": 1,
-    "best": "ab343fcb9020e766"
-  },
-  {
-    "code": "DE",
-    "name": "Germany",
-    "count": 6,
-    "best": "944537d88f1f819e"
-  },
-  {
-    "code": "PL",
-    "name": "Poland",
-    "count": 8,
-    "best": "b6e1bc0a30670ddf"
-  },
-  {
-    "code": "NL",
-    "name": "Netherlands",
-    "count": 4,
-    "best": "d03b16342956df00"
+    "count": 2,
+    "best": "94215c7a7f4e9538"
   },
   {
     "code": "JP",
@@ -36,9 +12,27 @@
     "best": "1a66491007642f83"
   },
   {
+    "code": "DE",
+    "name": "Germany",
+    "count": 2,
+    "best": "18d0d3cc48097991"
+  },
+  {
+    "code": "PL",
+    "name": "Poland",
+    "count": 7,
+    "best": "a4aece263ae811fc"
+  },
+  {
     "code": "FR",
     "name": "France",
-    "count": 1,
-    "best": "56e88be6b9146046"
+    "count": 7,
+    "best": "bc3114a139d2816a"
+  },
+  {
+    "code": "NL",
+    "name": "Netherlands",
+    "count": 13,
+    "best": "e59687c8f7c698c7"
   }
 ]
