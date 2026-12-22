@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-21T22:34:33Z",
-  "candidates_unique": 8508,
+  "generated_at": "2026-12-22T06:37:56Z",
+  "candidates_unique": 8529,
   "candidates_checked": 1200,
-  "verified": 42,
+  "verified": 44,
   "countries": 7,
   "sources": {
     "hproxy": {
-      "fetched": 26995,
-      "eligible": 6882,
+      "fetched": 26906,
+      "eligible": 6864,
       "error": null
     },
     "proxifly": {
-      "fetched": 13424,
+      "fetched": 13097,
       "eligible": 0,
       "error": null
     },
     "proxyscrape": {
-      "fetched": 1067,
-      "eligible": 345,
+      "fetched": 1926,
+      "eligible": 422,
       "error": null
     },
     "proxio": {
