@@ -1,27 +1,29 @@
 {
-  "generated_at": "2026-12-26T21:44:34Z",
-  "candidates_unique": 268,
-  "candidates_checked": 268,
-  "verified": 21,
-  "countries": 5,
+  "generated_at": "2026-12-27T05:34:27Z",
+  "candidates_unique": 7448,
+  "candidates_checked": 1200,
+  "verified": 37,
+  "countries": 7,
   "sources": {
     "hproxy": {
-      "fetched": 0,
-      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/all.json"
+      "fetched": 25715,
+      "eligible": 5838,
+      "error": null
     },
     "proxifly": {
-      "fetched": 13660,
+      "fetched": 14074,
       "eligible": 0,
       "error": null
     },
     "proxyscrape": {
-      "fetched": 1767,
-      "eligible": 268,
+      "fetched": 1796,
+      "eligible": 385,
       "error": null
     },
     "proxio": {
-      "fetched": 0,
-      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/proxio-io/proxy-list/main/all.json"
+      "fetched": 11656,
+      "eligible": 1817,
+      "error": null
     }
   }
 }
