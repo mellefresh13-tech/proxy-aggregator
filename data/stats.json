@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-30T14:11:32Z",
-  "candidates_unique": 7113,
+  "generated_at": "2026-12-30T21:17:57Z",
+  "candidates_unique": 7035,
   "candidates_checked": 1200,
-  "verified": 46,
+  "verified": 47,
   "countries": 7,
   "sources": {
     "hproxy": {
-      "fetched": 24819,
-      "eligible": 5572,
+      "fetched": 24606,
+      "eligible": 5494,
       "error": null
     },
     "proxifly": {
